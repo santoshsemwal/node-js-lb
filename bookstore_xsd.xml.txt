@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<bookstore
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:noNamespaceSchemaLocation="bookstore.xsd">
+
+    <book id="B101">
+
+        <title>Java Programming</title>
+
+        <author>Kishore Kumar</author>
+
+        <publisher>Pearson</publisher>
+
+        <price>550</price>
+
+        <year>2024</year>
+
+    </book>
+
+    <book id="B102">
+
+        <title>Web Technology</title>
+
+        <author>Anitha Rao</author>
+
+        <publisher>McGraw Hill</publisher>
+
+        <price>450</price>
+
+        <year>2023</year>
+
+    </book>
+
+    <book id="B103">
+
+        <title>Database Systems</title>
+
+        <author>Ramesh Babu</author>
+
+        <publisher>Oxford</publisher>
+
+        <price>600</price>
+
+        <year>2022</year>
+
+    </book>
+
+</bookstore>
